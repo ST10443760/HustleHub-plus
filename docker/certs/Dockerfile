@@ -4,7 +4,7 @@
 # the "certs" volume (see generate-certs.sh). OpenSSL is installed at build
 # time so the container needs no network access when it runs.
 
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 # uid/gid 1000 matches the api image's "node" user, which must read the key.
 RUN apk add --no-cache "openssl~=3.5" \
